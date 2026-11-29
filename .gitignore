@@ -1,0 +1,11 @@
+# Icarus Verilog simulation binaries
+*.vvp
+*.out
+
+# Waveform dumps
+*.vcd
+*.lxt
+
+# OS metadata
+.DS_Store
+Thumbs.db
